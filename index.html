@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional legal support services, translation, and marriage services in Pennsylvania. Document preparation, multilingual support, and wedding officiant services.">
+    <title>Legal Support & Translation Services | West Chester, PA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 
+    ============================================
+    CONFIGURATION INSTRUCTIONS
+    ============================================
+    To customize this website, edit the CONFIG object in script.js
+    
+    You can change:
+    - LLC_NAME: Your business name
+    - PHONE_NUMBER: Your contact phone
+    - EMAIL_ADDRESS: Your contact email
+    - BUSINESS_ADDRESS: Your physical address
+    - SUPPORTED_LANGUAGES: Array of languages you support
+    - SERVICE_AREAS: Array of cities/regions you serve
+    
+    All content will automatically update throughout the site.
+    ============================================
+    -->
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand" id="nav-brand">
+                <!-- Populated by JavaScript -->
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title" id="hero-title">
+                    <!-- Populated by JavaScript -->
+                </h1>
+                <p class="hero-subtitle">
+                    Legal support services, translation, and marriage services in Pennsylvania.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Request an Appointment</a>
+                    <a href="tel:" class="btn btn-secondary" id="hero-call-btn">
+                        <span class="btn-icon">📞</span>
+                        <span id="hero-call-text">Call Now</span>
+                    </a>
+                </div>
+                <p class="hero-disclaimer">
+                    <strong>Not a law firm. No legal advice provided.</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Professional support for your legal, translation, and marriage needs</p>
+            
+            <div class="services-grid">
+                <!-- Translation Services -->
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3 class="service-title">Translation Services</h3>
+                    <p class="service-description">
+                        Professional document translation services with certified and non-certified options.
+                    </p>
+                    <ul class="service-features">
+                        <li>Document translation</li>
+                        <li>Certified translations</li>
+                        <li>Non-certified translations</li>
+                        <li><span id="languages-list">Multilingual support</span></li>
+                    </ul>
+                </div>
+
+                <!-- Marriage Services -->
+                <div class="service-card">
+                    <div class="service-icon">💍</div>
+                    <h3 class="service-title">Marriage Services</h3>
+                    <p class="service-description">
+                        Wedding officiant services and marriage paperwork assistance for your special day.
+                    </p>
+                    <ul class="service-features">
+                        <li>Wedding officiant services</li>
+                        <li>Marriage paperwork assistance</li>
+                        <li>Flexible appointment times</li>
+                        <li>Mobile services available</li>
+                    </ul>
+                </div>
+
+                <!-- Document & Administrative Support -->
+                <div class="service-card">
+                    <div class="service-icon">📄</div>
+                    <h3 class="service-title">Document & Administrative Support</h3>
+                    <p class="service-description">
+                        Legal-related document preparation and administrative assistance.
+                    </p>
+                    <ul class="service-features">
+                        <li>Document preparation</li>
+                        <li>Form assistance</li>
+                        <li>Translation for legal documents</li>
+                        <li>Professional referrals</li>
+                    </ul>
+                    <p class="service-note">
+                        <small><em>Document preparation services only. No legal advice provided.</em></small>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Area Section -->
+    <section class="section service-area">
+        <div class="container">
+            <h2 class="section-title">Service Area</h2>
+            <p class="section-subtitle">Proudly serving Pennsylvania communities</p>
+            
+            <div class="service-area-content">
+                <div class="primary-area">
+                    <h3>Primary Service Area</h3>
+                    <p class="area-highlight">West Chester, PA</p>
+                </div>
+                
+                <div class="additional-areas">
+                    <h3>We Also Serve</h3>
+                    <ul class="areas-list" id="service-areas-list">
+                        <!-- Populated by JavaScript -->
+                    </ul>
+                    <p class="statewide-notice">
+                        <strong>Statewide Pennsylvania services available.</strong>
+                        Contact us to discuss your specific needs.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        We provide professional legal support services, translation assistance, and marriage services 
+                        to individuals and families throughout Pennsylvania. Our commitment is to deliver reliable, 
+                        confidential, and culturally sensitive support for all your administrative needs.
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <h4>🔒 Confidential</h4>
+                            <p>Your privacy and confidentiality are our top priorities.</p>
+                        </div>
+                        <div class="about-feature">
+                            <h4>🌍 Multilingual</h4>
+                            <p>We offer services in multiple languages to serve diverse communities.</p>
+                        </div>
+                        <div class="about-feature">
+                            <h4>✓ Reliable</h4>
+                            <p>Professional, timely, and accurate service you can trust.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-disclaimer">
+                        <p>
+                            <strong>Important Notice:</strong> We are not a law firm and do not provide legal advice. 
+                            Our services include document preparation, administrative support, translation assistance, 
+                            general guidance, and professional referrals when needed.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Simple, straightforward process</p>
+            
+            <div class="steps-grid">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Contact Us</h3>
+                    <p class="step-description">
+                        Reach out by phone, email, or contact form to discuss your needs.
+                    </p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Review & Quote</h3>
+                    <p class="step-description">
+                        We'll review your requirements and provide a clear quote and timeline.
+                    </p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Service Delivery</h3>
+                    <p class="step-description">
+                        We complete your service with professionalism and attention to detail.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-subtitle">Trusted by families and individuals across Pennsylvania</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Excellent service! They helped me with document translation for my immigration paperwork. 
+                        Professional, fast, and very helpful throughout the entire process."
+                    </p>
+                    <p class="testimonial-author">— M.R., West Chester</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "They officiated our wedding ceremony and it was perfect! Very accommodating and made 
+                        our special day stress-free. Highly recommend their marriage services."
+                    </p>
+                    <p class="testimonial-author">— J.L. & A.T., Philadelphia</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">
+                        "Great help with legal document preparation. They explained everything clearly and 
+                        made sure I understood the process. Very patient and professional."
+                    </p>
+                    <p class="testimonial-author">— C.M., Chester County</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Get answers to common questions</p>
+            
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Are you a law firm?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            No, we are not a law firm. We provide document preparation, administrative support, 
+                            and translation services. We do not provide legal advice or represent clients in 
+                            legal matters. For legal advice, please consult with a licensed attorney.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you provide legal advice?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            No, we do not provide legal advice. Our services are limited to document preparation, 
+                            form assistance, translation, and general guidance. We can provide referrals to 
+                            licensed attorneys when legal advice is needed.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What languages do you support?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p id="faq-languages">
+                            <!-- Populated by JavaScript -->
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you travel for marriage ceremonies?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Yes, we offer mobile marriage services. We can travel to your preferred location 
+                            within our service area. Additional travel fees may apply for locations outside 
+                            our primary service area. Contact us to discuss your specific needs.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How does pricing work?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>
+                            Pricing varies based on the service type and complexity. We provide clear, upfront 
+                            quotes after discussing your specific needs. Contact us for a free consultation and 
+                            detailed pricing information. We believe in transparent, fair pricing with no hidden fees.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to get started? Contact us today.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <strong>Phone:</strong>
+                        <a href="tel:" id="contact-phone-link">
+                            <span id="contact-phone"><!-- Populated by JavaScript --></span>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Email:</strong>
+                        <a href="mailto:" id="contact-email-link">
+                            <span id="contact-email"><!-- Populated by JavaScript --></span>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Address:</strong>
+                        <span id="contact-address"><!-- Populated by JavaScript --></span>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <strong>Hours:</strong>
+                        <span>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: By appointment<br>Sunday: Closed</span>
+                    </div>
+                    
+                    <div class="contact-disclaimer">
+                        <p><strong>⚠️ Not a law firm. No legal advice provided.</strong></p>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="form-error" id="name-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                            <span class="form-error" id="phone-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="form-error" id="email-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Needed *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service...</option>
+                                <option value="translation">Translation Services</option>
+                                <option value="marriage">Marriage Services</option>
+                                <option value="document">Document & Administrative Support</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <span class="form-error" id="service-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="datetime">Preferred Date/Time</label>
+                            <input type="text" id="datetime" name="datetime" placeholder="e.g., Next Tuesday at 2 PM">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="form-error" id="message-error"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                    
+                    <div class="form-success" id="form-success" style="display: none;">
+                        <h4>✓ Message Sent Successfully!</h4>
+                        <p>Thank you for contacting us. We'll respond to your inquiry as soon as possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 id="footer-business-name"><!-- Populated by JavaScript --></h4>
+                    <p id="footer-address"><!-- Populated by JavaScript --></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>
+                        Phone: <a href="tel:" id="footer-phone-link"><span id="footer-phone"><!-- Populated by JavaScript --></span></a><br>
+                        Email: <a href="mailto:" id="footer-email-link"><span id="footer-email"><!-- Populated by JavaScript --></span></a>
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>
+                        Monday - Friday: 9:00 AM - 6:00 PM<br>
+                        Saturday: By appointment<br>
+                        Sunday: Closed
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-disclaimer">
+                    <strong>⚠️ IMPORTANT NOTICE:</strong> Not a law firm. No legal advice provided. 
+                    We provide document preparation, administrative support, and translation services only.
+                </p>
+                <p class="footer-copyright">
+                    &copy; <span id="current-year">2026</span> <span id="footer-copyright-name"><!-- Populated by JavaScript --></span>. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
