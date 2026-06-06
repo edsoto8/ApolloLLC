@@ -1,6 +1,6 @@
 # Legal Support Services Website
 
-A professional, mobile-friendly business website for Pennsylvania-based legal support, translation, and marriage services.
+A professional, mobile-friendly business website for Pennsylvania-based legal support, translation, marriage officiation, immigration assistance, and accounting services.
 
 ## ⚠️ Important Legal Notice
 
@@ -79,7 +79,7 @@ This is a static website that can be deployed to any web hosting service. Here a
 
 ### Sections Included
 1. **Hero Section** - Eye-catching headline with clear call-to-action
-2. **Services Section** - Three service cards (Translation, Marriage, Document Support)
+2. **Services Section** - Six service cards (Translation, Marriage Officiation, Document Support, Immigration, Accounting, Notary)
 3. **Service Area Section** - Geographic coverage information
 4. **About Section** - Business overview with key features
 5. **How It Works** - 3-step process explanation
@@ -161,6 +161,40 @@ ParalegalWebsite/
 - Fast loading times
 - Mobile-optimized
 
+## 🛎️ Services Offered
+
+### 1. Translation & Document Support
+Certified document translation (English ↔ Spanish/Portuguese and other languages), assistance preparing immigration forms, court paperwork, and other official documents. **No legal advice provided.**
+
+### 2. Marriage Officiation (Pennsylvania Certified)
+Legally authorized to solemnize marriages in the Commonwealth of Pennsylvania. Services include:
+- Ceremony officiation (civil, bilingual, or religious-themed)
+- Assistance understanding Pennsylvania marriage license requirements
+- Coordination with county offices for license filing
+
+> **Note:** The officiant must be registered with the Pennsylvania Department of State or ordained through a recognized organization. Verify your certification status before advertising this service.
+
+### 3. Immigration Assistance
+Non-attorney immigration document preparation and support, including:
+- Assistance completing USCIS forms (I-130, I-485, I-765, N-400, etc.)
+- Translation of supporting documents
+- Checklist guidance for application packages
+- Referrals to licensed immigration attorneys for legal questions
+
+> **Disclaimer:** Immigration assistance is limited to form preparation and document organization. This is **not** legal representation. Clients must be clearly informed that you are not an immigration attorney and cannot provide legal advice under 8 CFR § 292.
+
+### 4. Basic Accounting Services
+Bookkeeping and administrative financial services for individuals and small businesses, including:
+- Income and expense tracking
+- Monthly bookkeeping and bank reconciliation
+- Invoicing and accounts payable/receivable support
+- Preparation of records for tax filing (clients file with a licensed CPA or tax preparer)
+- Business registration document assistance (LLC formation, EIN application support)
+
+> **Note:** Accounting services are administrative in nature. For tax advice, audits, or CPA-certified statements, clients will be referred to a licensed accountant.
+
+---
+
 ## ⚖️ Legal Compliance
 
 The website includes multiple disclaimers that state:
@@ -168,7 +202,11 @@ The website includes multiple disclaimers that state:
 - Services are limited to document preparation and administrative support
 - Disclaimers appear in: Hero section, Contact section, Footer
 
-**Important:** Ensure your business operations comply with Pennsylvania state laws regarding the unauthorized practice of law (UPL).
+**Important:** Ensure your business operations comply with:
+- Pennsylvania state laws regarding the unauthorized practice of law (UPL)
+- 8 CFR § 292 regarding non-attorney immigration representatives
+- Pennsylvania Department of State requirements for marriage officiants
+- Any applicable licensing or bonding requirements for document preparers
 
 ## 📞 Support & Customization
 
