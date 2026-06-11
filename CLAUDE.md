@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Static HTML/CSS/JS website for a Pennsylvania-based LLC offering legal support, translation, marriage officiation, immigration assistance, and basic accounting services. No build step, no framework, no dependencies — open `index.html` directly in a browser.
+Static HTML/CSS/JS website for a Pennsylvania-based LLC offering legal support, translation, marriage officiation, immigration assistance, and basic accounting services. No build step, no framework, no JS dependencies — open `index.html` directly in a browser. The only external resources are Google Fonts (Fraunces + Inter), loaded via `<link>` in `index.html` with system-font fallbacks.
 
 ## Running Locally
 
@@ -14,9 +14,9 @@ Open `index.html` in any modern browser. No server required.
 
 Three files drive the entire site:
 
-- **`script.js`** — Single `CONFIG` object at the top is the only place business information lives. On `DOMContentLoaded`, JavaScript reads `CONFIG` and injects values into DOM elements by ID. To change the business name, phone, email, address, languages, or service areas, edit only `script.js:26–52`.
+- **`script.js`** — Single `CONFIG` object at the top is the only place business information lives. On `DOMContentLoaded`, JavaScript reads `CONFIG` and injects values into DOM elements by ID. To change the business name, phone, email, address, languages, or service areas, edit only the `CONFIG` object at the top of `script.js`.
 - **`index.html`** — Static structure. Dynamic fields are empty placeholder elements with IDs (e.g., `id="hero-title"`, `id="contact-phone"`). Do not hardcode business info here.
-- **`styles.css`** — All theming is through CSS custom properties defined in `:root` (lines 11–59). Colors, spacing, typography, and shadows are all variables — change the palette by editing those variables only, not scattered inline values.
+- **`styles.css`** — All theming is through CSS custom properties defined in `:root` at the top of the file. Colors, spacing, typography, shadows, radii, and motion are all variables — change the palette by editing those variables only, not scattered inline values.
 
 ## Key Conventions
 
@@ -27,6 +27,8 @@ Three files drive the entire site:
 **Contact form flow:** On submit, `validateForm()` runs client-side validation, then a `mailto:` link is constructed from `CONFIG.EMAIL_ADDRESS` and opened. No backend; form data goes to the business email via the user's mail client.
 
 **`updateConfig()`** is exposed on `window` for live testing in the browser console — useful for previewing content changes without editing files.
+
+**Scroll-reveal animations:** Elements with class `reveal` fade in when scrolled into view (IntersectionObserver in `initScrollReveal()`). The hidden state is gated behind the `js` class on `<html>` (added by `script.js`), so content stays visible if JavaScript fails. `prefers-reduced-motion` disables the effect.
 
 ## Legal Disclaimers
 
